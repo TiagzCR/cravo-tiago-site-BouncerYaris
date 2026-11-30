@@ -2,11 +2,98 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Yaris</title>
+    <title>Yaris Cookie Evolution</title>
+
+    <style>
+        body {
+            background: #f5f5f5;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        #yaris {
+            width: 300px;
+            transition: width 0.8s ease;
+            image-rendering: pixelated;
+        }
+
+        #yaris.grande {
+            width: 450px;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 12px;
+            border: none;
+            background: #d6a36a;
+        }
+    </style>
 </head>
+
 <body>
 
-    <img src="yaris_fast_bounce.gif" alt="Yaris qui rebondit" width="300">
+    <h1>La Yaris et son cookie 🍪</h1>
+
+    <img id="yaris" src="yaris_grise.png" alt="Yaris">
+
+    <br><br>
+
+    <button id="cookieButton" onclick="evolution()">
+        🍪 Donner un cookie
+    </button>
+
+    <script>
+        const yaris = document.getElementById("yaris");
+        const button = document.getElementById("cookieButton");
+
+        let enCours = false;
+        let terminee = false;
+
+        // Durée d'une animation cookie (en ms)
+        const dureeCookie = 1500;
+
+        function evolution() {
+
+            // Si l'animation est terminée : retour à la Yaris normale
+            if (terminee) {
+                yaris.src = "yaris_grise.png";
+                yaris.classList.remove("grande");
+
+                button.textContent = "🍪 Donner un cookie";
+                terminee = false;
+                return;
+            }
+
+            if (enCours) return;
+
+            enCours = true;
+            button.disabled = true;
+
+            // 1 : Yaris qui mange le cookie
+            yaris.src = "yaris_cookie.gif";
+
+            // 2 : Répéter l'animation cookie une seconde fois
+            setTimeout(() => {
+                yaris.src = "yaris_cookie.gif?replay=" + Date.now();
+            }, dureeCookie);
+
+            // 3 : Explosion et transformation
+            setTimeout(() => {
+                yaris.src = "yaris_cross_evolution.gif";
+                yaris.classList.add("grande");
+            }, dureeCookie * 2);
+
+            // Fin de l'animation
+            setTimeout(() => {
+                button.disabled = false;
+                button.textContent = "🔄 Recommencer";
+                enCours = false;
+                terminee = true;
+            }, dureeCookie * 2 + 2000);
+        }
+    </script>
 
 </body>
 </html>
