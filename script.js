@@ -19,7 +19,7 @@ function evolution() {
         yaris.classList.remove("grande");
         yaris.classList.remove("arret");
 
-        yaris.src = "yaris_grise.png";
+        yaris.src = "yaris_grise.gif";
 
         button.textContent = "🍪 Donner un cookie";
 
