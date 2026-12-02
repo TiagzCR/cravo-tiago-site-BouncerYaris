@@ -29,9 +29,9 @@
       <p>Une comédie tournée à Orléans, avec des figurants de la ville. Avant-première samedi en présence de l'équipe.</p>
     </article>
 
-    <section>
+    <section id="programme">
       <h2>À l'affiche</h2>
-      <!-- À toi 1 -->
+      
       <div>
         <div>
           <h3>Les Pieds dans la Loire</h3>
@@ -54,49 +54,57 @@
       </div>
     </section>
 
-    <section>
+    <section id="tarifs">
       <h2>Tarifs</h2>
       <!-- À toi 2 -->
       <table>
+        <caption>Tarif Ciné Loire</caption>
         <tr>
-          <td>Public</td>
-          <td>Quand ?</td>
-          <td>Prix</td>
-        </tr>
-        <tr>
-          <td>Plein tarif</td>
+          <th scope="col">Public</th>
+          <th scope="col">Quand ?</th>
+          <th scope="col">Prix</th>
+        </tbody>
+        <tbody>
+          <th scope="row">Plein tarif</th>
           <td>Tous les jours</td>
-          <td>9 €</td>
-        </tr>
-        <tr>
-          <td>Étudiant</td>
+          <td scope="row">9 €</td>
+        </tbody>
+        <tbody>
+          <th score="row">Étudiant</th>
           <td>Du lundi au jeudi</td>
-          <td>5 €</td>
-        </tr>
-        <tr>
-          <td>Moins de 14 ans</td>
+          <td span class="prix">5 €</td>
+        </tbody>
+        <tbody>
+          <th scope="row">Moins de 14 ans</th>
           <td>Tous les jours</td>
-          <td>4,50 €</td>
+          <td span class="prix">4,50 €</td>
         </tr>
       </table>
     </section>
 
-    <section>
+    <section id="reservation">
       <h2>Réserver</h2>
       <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
-        Nom
+
+        <label for="nom">Nom</label>
         <input type="text" id="nom" name="nom">
-        E-mail
-        <input type="text" id="email" name="email">
-        Date
-        <input type="text" id="date" name="date">
-        Nombre de places
-        <input type="text" id="places" name="places">
-        Message
-        <input type="text" id="message" name="message">
+
+        <label for="email">Courrier Electronique</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+
+        <label for="places">Places</label>
+        <input type="number" id="places" name="places">
+
+        <label for="message">MSG</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <input type="textarea" id="message" name="message">
       </form>
       <button>Réserver</button>
+      <label for="reserver">Réserve</label>
     </section>
 
     <aside>
