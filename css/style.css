@@ -1,0 +1,55 @@
+:root {
+  --noir: #111111;
+  --blanc: #F4F4F6;
+  --jaune: #DDF849;
+  --fond: #58595B;
+  --gris: #666666;
+  --rayon: 14px;
+}
+
+@font-face {
+  font-family: "Toyota Type";
+  src: url("../fonts/ToyotaType-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  line-height: 1.5;
+  font-family: "Toyota Type";
+  background: var(--fond);
+  color: var(--blanc);
+  line-height: 1.5;
+}
+
+.logohead{
+    display: flex;
+    gap: 5px;
+}
+
+.container{
+    max-width:1200px; margin: 0 auto;
+
+}
+
+nav, nav ul{
+    display: flex;
+    gap: 33px;
+}
+
+header{
+    background-color: #EB0A1E;
+}
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a{
+    color: #F4F4F6;
+}
