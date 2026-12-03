@@ -25,18 +25,20 @@ body {
   line-height: 1.5;
 }
 
-.logohead{
-    display: flex;
-    gap: 5px;
+.container {
+    width: 100%;
+    padding: 0 30px;
 }
 
-.container{
-    max-width:1200px; margin: 0 auto;
-
+nav {
+    display: flex;
+    align-items: center;
+    height: 100%;
 }
 
-nav, nav ul{
+nav ul {
     display: flex;
+    align-items: center;
     gap: 33px;
 }
 
@@ -52,4 +54,27 @@ ul, ol {
 
 nav a{
     color: #F4F4F6;
+    text-decoration: none;
+}
+
+.logohead {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.logohead img {
+    width: 90px;
+    height: auto;
+}
+
+.frontpagename {
+    font-size: 70px;
+    margin: 0;
+}
+
+main{
+    padding-top: 30px;
 }
