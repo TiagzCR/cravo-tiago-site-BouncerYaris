@@ -57,6 +57,14 @@ nav a{
     text-decoration: none;
 }
 
+nav a:hover{
+    text-decoration: underline;
+}
+
+nav a.active {
+    font-weight: bold;
+}
+
 .logohead {
     display: flex;
     align-items: center;
@@ -77,4 +85,30 @@ nav a{
 
 main{
     padding-top: 30px;
+}
+
+.menuimages {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px;
+}
+
+.menuimages img {
+    width: 350px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+
+.menuimages p {
+    flex: 1;
+    max-width: 550px;
+    text-align: justify;
+    line-height: 1.4;
+    font-size: 15px;
+    margin: 0;
+    margin-bottom: 15px;
 }
