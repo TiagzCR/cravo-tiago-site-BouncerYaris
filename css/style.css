@@ -1,8 +1,8 @@
 :root {
   --noir: #111111;
-  --blanc: #F4F4F6;
-  --jaune: #DDF849;
-  --fond: #58595B;
+  --blanc: #f4f4f6;
+  --jaune: #ddf849;
+  --fond: #58595b;
   --gris: #666666;
   --rayon: 14px;
 }
@@ -14,7 +14,9 @@
   font-style: normal;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -26,89 +28,101 @@ body {
 }
 
 .container {
-    width: 100%;
-    padding: 0 30px;
+  width: 100%;
+  padding: 0 30px;
+}
+
+.sticky-top {
+  position: sticky;
+  top: 32px;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 nav {
-    display: flex;
-    align-items: center;
-    height: 100%;
+  display: flex;
+  align-items: center;
+  height: 100%;
 }
 
 nav ul {
-    display: flex;
-    align-items: center;
-    gap: 33px;
+  display: flex;
+  align-items: center;
+  gap: 33px;
 }
 
-header{
-    background-color: #EB0A1E;
+header {
+  background-color: #eb0a1e;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-nav a{
-    color: #F4F4F6;
-    text-decoration: none;
+nav a {
+  color: #f4f4f6;
+  text-decoration: none;
 }
 
-nav a:hover{
-    text-decoration: underline;
+nav a:hover {
+  text-decoration: underline;
 }
 
 nav a.active {
-    font-weight: bold;
+  font-weight: bold;
 }
 
 .logohead {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 20px;
-    width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 100%;
 }
 
 .logohead img {
-    width: 90px;
-    height: auto;
+  width: 90px;
+  height: auto;
 }
 
 .frontpagename {
-    font-size: 70px;
-    margin: 0;
+  font-size: 70px;
+  margin: 0;
 }
 
-main{
-    padding-top: 30px;
+main {
+  padding-top: 30px;
 }
 
 .menuimages {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 20px;
 }
 
 .menuimages img {
-    width: 350px;
-    height: 260px;
-    object-fit: cover;
-    border-radius: 15px;
-    flex-shrink: 0;
+  width: 350px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  flex-shrink: 0;
 }
 
 .menuimages p {
-    flex: 1;
-    max-width: 550px;
-    text-align: justify;
-    line-height: 1.4;
-    font-size: 15px;
-    margin: 0;
-    margin-bottom: 15px;
+  flex: 1;
+  max-width: 550px;
+  text-align: justify;
+  line-height: 1.4;
+  font-size: 15px;
+  margin: 0;
+  margin-bottom: 15px;
 }
