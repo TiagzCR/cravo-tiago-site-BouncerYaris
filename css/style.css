@@ -26,8 +26,11 @@ body {
   margin: 0;
   line-height: 1.5;
   font-family: "Toyota Type", Arial, sans-serif;
-  background: url(../img/fond.gif);
+  background: url(../img/fond.png);
   color: var(--black);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
 .container {
