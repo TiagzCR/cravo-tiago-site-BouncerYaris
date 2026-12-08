@@ -21,3 +21,14 @@ theme.onclick = () => {
     ? "Clair"
     : "Sombre";
 };
+
+theme.onclick = () => {
+  document.body.classList.toggle("dark-theme");
+  localStorage.setItem(
+    "theme-yaris",
+    document.body.classList.contains("dark-theme") ? "dark" : "light",
+  );
+};
+
+if (localStorage.getItem("theme-yaris") === "dark")
+  document.body.classList.add("dark-theme");
