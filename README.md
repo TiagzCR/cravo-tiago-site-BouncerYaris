@@ -1,127 +1,149 @@
+# Toyota Yaris — Site Web
 
+**Présentation d'un projet de conception et de développement web consacré à la Toyota Yaris.**
 
-# HISTOIRE DE LA YARIS
+Site web : [Consulter le site](https://tiagzcr.github.io/cravo-tiago-site-BouncerYaris/index.html)
 
-**Site :** Histoire de la Yaris
-
-**Auteur :** Tiago CRAVO 
----
-
-# INSPIRATION
-
-https://www.toyota.com/itsacar/ , https://pixeljoint.com/ , https://toyota.com 
+Dépôt GitHub : [cravo-tiago-site-BouncerYaris](https://github.com/tiagzcr/cravo-tiago-site-BouncerYaris)
 
 ---
 
-# PLAN DU SITE
+## 1. Présentation du projet
 
-Le site est organisé autour de trois types de pages principales.
+Ce projet consiste en la création d'un site web organisé autour de plusieurs pages thématiques.
 
-## 1. Page d'accueil – Histoire de la Yaris
+L'objectif est de concevoir une interface claire, structurée et accessible, permettant de naviguer facilement entre les différentes sections du site.
 
-La page d'accueil présente l'histoire générale de la Toyota Yaris.
+Le projet permet également de mettre en pratique des compétences en développement web, en organisation de contenu et en conception d'interfaces.
 
-Elle comprend :
+## 2. Organisation du site
 
-- **En-tête :** titre « Histoire de la Yaris », animation de la Yaris et barre grise commune à toutes les pages.
-- **Première Yaris :** présentation visuelle de la première génération.
-- **Dernière Yaris :** présentation visuelle du modèle le plus récent.
-- **Texte introductif :** présentation générale de l'histoire du véhicule.
-- **Histoire par périodes :** boutons permettant d'accéder aux différentes périodes historiques (période 1, période 2, période 3, période 4, etc.).
-- **Zone complémentaire :** espace réservé à un contenu visuel ou informatif.
-- **Pied de page :** informations pratiques et mentions légales.
+Le site est organisé en plusieurs pages indépendantes, accessibles depuis le menu de navigation principal.
 
-## 2. Pages des différentes périodes
+### 2.1. Page d'accueil
 
-Chaque période possède une page dédiée présentant les modèles commercialisés durant celle-ci.
+**Fichier :** `index.html`
 
-La structure comprend :
+La page d'accueil constitue le point d'entrée du site.
 
-- **En-tête :** animation de la Yaris, années de début et de fin, numéro de la période et génération concernée.
-- **Liste des modèles :** présentation horizontale des différents modèles disponibles.
-- **Barre de défilement :** navigation horizontale permettant de consulter tous les modèles.
-- **Texte introductif :** présentation historique de la période et de ses principales évolutions.
+Elle comprend notamment :
 
-Chaque modèle présenté dans la liste est cliquable et redirige vers sa page détaillée.
+- Une présentation générale du projet.
+- Une organisation des différentes sections.
+- Des liens de navigation vers les autres pages.
+- Un accès à la page de présentation personnelle et au CV.
 
-## 3. Pages détaillées des modèles
+### 2.2. Première section
 
-Chaque modèle dispose de sa propre page présentant ses informations et ses caractéristiques.
+**Fichier :** `periode1.html`
 
-La structure comprend :
+Page dédiée à la première partie du contenu du site.
 
-- **En-tête :** animation de la Yaris et nom du modèle.
-- **Galerie d'images :** plusieurs images permettant de visualiser le véhicule.
-- **Texte introductif :** présentation générale du modèle.
-- **Caractéristiques techniques :** motorisations disponibles, prix et statistiques variées.
+### 2.3. Deuxième section
 
-## 4. Pop-up cookies
+**Fichier :** `periode2.html`
 
-Lors de la première visite, une fenêtre contextuelle propose deux choix :
+Page dédiée à la deuxième partie du contenu du site.
 
-**Refuser les cookies :**
-- Fermeture de la fenêtre.
-- Aucun changement visuel sur la Yaris.
-- Conservation du choix de refus.
+### 2.4. Troisième section
 
-**Accepter les cookies :**
-- Fermeture de la fenêtre.
-- Animation de la Yaris qui mange un cookie.
-- Transformation animée de la Yaris en Yaris Cross.
-- Conservation du choix de l'utilisateur.
+**Fichier :** `periode3.html`
+
+Page dédiée à la troisième partie du contenu du site.
+
+### 2.5. Quatrième section
+
+**Fichier :** `periode4.html`
+
+Page dédiée à la quatrième partie du contenu du site.
+
+### 2.6. Cinquième section
+
+**Fichier :** `periode5.html`
+
+Page complémentaire intégrée à la navigation générale du site.
+
+### 2.7. Présentation personnelle et CV
+
+**Répertoire :** `CV/`
+
+Le projet comprend également une page consacrée à la présentation personnelle de son auteur.
+
+Cette page regroupe notamment :
+
+- Le profil personnel.
+- Le parcours scolaire et les formations.
+- Les expériences professionnelles.
+- Les compétences techniques et informatiques.
+- Les projets réalisés.
+- Les centres d'intérêt.
+- Les informations de contact.
+
+## 3. Navigation du site
+
+L'accès aux différentes sections est assuré par un menu de navigation permettant de passer d'une page à l'autre.
+
+| Section   | Fichier         | Fonction                  |
+| --------- | --------------- | ------------------------- |
+| Accueil   | `index.html`    | Page principale           |
+| Section 1 | `periode1.html` | Première page thématique  |
+| Section 2 | `periode2.html` | Deuxième page thématique  |
+| Section 3 | `periode3.html` | Troisième page thématique |
+| Section 4 | `periode4.html` | Quatrième page thématique |
+| Section 5 | `periode5.html` | Page complémentaire       |
+| CV        | `CV/`           | Présentation personnelle  |
+
+## 4. Objectifs du projet
+
+La réalisation de ce site poursuit plusieurs objectifs :
+
+- Concevoir un site web multipage.
+- Organiser les contenus de manière structurée.
+- Mettre en place un système de navigation entre les différentes pages.
+- Développer une interface claire et cohérente.
+- Travailler sur la mise en page et l'expérience utilisateur.
+- Mettre en pratique des compétences en développement web.
+- Découvrir et utiliser GitHub pour la gestion du projet.
+- Publier un site web à l'aide de GitHub Pages.
+
+## 5. Technologies et hébergement
+
+Le projet repose sur une architecture web organisée en plusieurs pages HTML indépendantes.
+
+Les technologies et outils utilisés comprennent :
+
+- **HTML5** : structure et organisation des pages.
+- **CSS3** : mise en forme et présentation visuelle.
+- **JavaScript** : gestion des interactions et fonctionnalités dynamiques, lorsque nécessaire.
+- **GitHub** : gestion et hébergement du code source.
+- **GitHub Pages** : publication et mise en ligne du site.
+
+Le site est hébergé et publié à l'aide de GitHub Pages, permettant son accès directement depuis un navigateur web.
+
+**Plateforme d'hébergement :** GitHub Pages
+
+**Dépôt du projet :**
+
+[https://github.com/tiagzcr/cravo-tiago-site-BouncerYaris](https://github.com/tiagzcr/cravo-tiago-site-BouncerYaris)
+
+**Adresse du site :**
+
+[https://tiagzcr.github.io/cravo-tiago-site-BouncerYaris/index.html](https://tiagzcr.github.io/cravo-tiago-site-BouncerYaris/index.html)
+
+## 6. Accès au site
+
+Le site est accessible publiquement à l'adresse suivante :
+
+[https://tiagzcr.github.io/cravo-tiago-site-BouncerYaris/index.html](https://tiagzcr.github.io/cravo-tiago-site-BouncerYaris/index.html)
+
+Aucune installation ni configuration particulière n'est nécessaire pour consulter les différentes pages.
+
+## 7. Auteur
+
+**Tiago Cravo**
+
+Profil GitHub : [@tiagzcr](https://github.com/tiagzcr)
 
 ---
 
-# TEXTES
-
-## 1. Page d'accueil
-
-**Titre principal :** Histoire de la Yaris
-
-**Texte introductif :**
-
-Présentation de l'histoire de la Toyota Yaris, de son lancement à ses générations actuelles. Cette section retrace les grandes étapes de son évolution, les changements apportés au fil des années et les innovations qui ont marqué son histoire.
-
-**Première Yaris :** présentation de la première génération commercialisée.
-
-**Dernière Yaris :** présentation de la génération la plus récente.
-
-**Navigation :** Histoire par périodes.
-
-## 2. Pages des périodes
-
-**Titre :** Année de début – Année de fin // PÉRIODE X // YARIS X
-
-**Texte introductif :**
-
-Présentation de la génération concernée, de son contexte de commercialisation et des principales évolutions apportées par rapport à la génération précédente.
-
-Les informations pourront notamment aborder :
-- Les évolutions du design.
-- Les innovations technologiques.
-- Les nouvelles motorisations.
-- Les changements apportés à l'intérieur du véhicule.
-- Les évolutions des différentes versions.
-
-## 3. Pages des modèles
-
-**Titre :** Modèle X // Yaris X
-
-**Texte introductif :**
-
-Présentation générale du modèle, de son année de commercialisation, de son positionnement dans l'histoire de la Yaris et de ses principales particularités.
-
-**Informations techniques :**
-- Années de commercialisation.
-- Motorisations.
-- Puissance.
-- Consommation.
-- Prix de commercialisation.
-- Dimensions et caractéristiques techniques.
-- Statistiques et informations complémentaires.
-
-## 4. Textes complémentaires
-
-Des textes pourront également être intégrés aux différentes pages afin d'enrichir la présentation historique et technique.
-
-Ils devront être organisés chronologiquement et adaptés à chaque génération et à chaque modèle.
+_Projet de conception et de développement web réalisé par Tiago Cravo._
