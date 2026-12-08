@@ -1,0 +1,23 @@
+const header = document.querySelector(".header-content, .logohead");
+
+const nav = header?.querySelector(".navigation, nav");
+
+const burger = document.createElement("button");
+burger.className = "menu-toggle";
+burger.textContent = "Menu";
+
+const theme = document.createElement("button");
+theme.className = "theme-toggle";
+theme.textContent = "Sombre";
+
+header.insertBefore(burger, nav);
+header.insertBefore(theme, nav);
+
+burger.onclick = () => nav.classList.toggle("is-open");
+
+theme.onclick = () => {
+  document.body.classList.toggle("dark-theme");
+  theme.textContent = document.body.classList.contains("dark-theme")
+    ? "Clair"
+    : "Sombre";
+};
