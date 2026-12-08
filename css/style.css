@@ -213,7 +213,6 @@ footer {
   background-color: var(--couleur-footer);
   color: var(--blanc);
 }
-
 .footer-content {
   display: flex;
   align-items: center;
