@@ -116,9 +116,10 @@ nav a.active {
 .menu-toggle,
 .theme-toggle {
   padding: 8px 12px;
-  border: 0;
+  border: 25px;
   border-radius: var(--rayon);
-  background-color: var(--jaune);
+  background-color: var(--transparent);
+  outline: 1px solid var(--noir);
   color: var(--noir);
   cursor: pointer;
   font: inherit;
