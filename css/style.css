@@ -9,6 +9,24 @@
   --black: #111111;
   --red: #eb0a1e;
   --rayon: 14px;
+
+  --couleur-texte: var(--black);
+  --couleur-texte-secondaire: #555555;
+  --couleur-carte: var(--white);
+  --couleur-carte-image: var(--light-gray);
+  --couleur-separateur: #dddddd;
+  --couleur-header: var(--red);
+  --couleur-footer: var(--noir);
+}
+
+body.dark-theme {
+  --couleur-texte: var(--blanc);
+  --couleur-texte-secondaire: #cccccc;
+  --couleur-carte: #242424;
+  --couleur-carte-image: #333333;
+  --couleur-separateur: #555555;
+  --couleur-header: #242424;
+  --couleur-footer: #111111;
 }
 
 @font-face {
@@ -26,11 +44,12 @@ body {
   margin: 0;
   line-height: 1.5;
   font-family: "Toyota Type", Arial, sans-serif;
-  background: url(../img/fond.png);
-  color: var(--black);
+  background-color: var(--couleur-carte);
+  background-image: url("../img/fond.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  color: var(--couleur-texte);
 }
 
 .container {
@@ -58,11 +77,11 @@ ol {
 }
 
 header {
-  background-color: #eb0a1e;
+  background-color: var(--couleur-header);
 }
 
 nav a {
-  color: #f4f4f6;
+  color: var(--blanc);
   text-decoration: none;
 }
 
@@ -74,7 +93,8 @@ nav a.active {
   font-weight: bold;
 }
 
-.logohead {
+.logohead,
+.header-content {
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -82,7 +102,8 @@ nav a.active {
   width: 100%;
 }
 
-.logohead img {
+.logohead img,
+.brand-logo {
   width: 90px;
   height: auto;
 }
@@ -92,6 +113,21 @@ nav a.active {
   margin: 0;
 }
 
+.menu-toggle,
+.theme-toggle {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background-color: var(--noir);
+  color: var(--blanc);
+  cursor: pointer;
+  font: inherit;
+}
+
+.menu-toggle {
+  display: none;
+}
+
 main {
   padding: 55px 0 70px;
   min-height: 600px;
@@ -99,10 +135,10 @@ main {
 
 .menuimages {
   display: grid;
-  grid-template-columns: minmax(180px, 250px) minmax(0, 1fr) minmax(
-      180px,
-      250px
-    );
+  grid-template-columns:
+    minmax(180px, 250px)
+    minmax(0, 1fr)
+    minmax(180px, 250px);
   align-items: start;
   gap: 30px;
 }
@@ -110,12 +146,14 @@ main {
 .image-block {
   position: sticky;
   top: 20px;
-  background: var(--light-gray);
+  background: var(--couleur-carte-image);
+  color: var(--couleur-texte);
   padding: 10px;
   border-radius: 5px;
 }
 
 .image-block img {
+  display: block;
   width: 100%;
   height: auto;
   max-height: 230px;
@@ -128,19 +166,20 @@ main {
   padding: 10px 3px 3px;
   font-size: 10px;
   font-weight: 600;
-  color: var(--gris);
+  color: var(--couleur-texte-secondaire);
   text-align: center;
 }
 
 .history-content {
-  background: var(--white);
+  background: var(--couleur-carte);
+  color: var(--couleur-texte);
   padding: 20px;
 }
 
 .section-heading {
   margin-bottom: 25px;
   padding-bottom: 15px;
-  border-bottom: 1px solid #dddddd;
+  border-bottom: 1px solid var(--couleur-separateur);
 }
 
 .section-subtitle {
@@ -151,7 +190,7 @@ main {
 }
 
 .section-heading h2 {
-  color: var(--black);
+  color: var(--couleur-texte);
   font-size: 27px;
   font-weight: 800;
   line-height: 1.4;
@@ -163,11 +202,24 @@ main {
 }
 
 .history-content p {
-  color: #555555;
+  color: var(--couleur-texte-secondaire);
   font-size: 13px;
   line-height: 2;
   text-align: justify;
   margin-bottom: 22px;
+}
+
+footer {
+  background-color: var(--couleur-footer);
+  color: var(--blanc);
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 20px;
 }
 
 @media (max-width: 900px) {
@@ -190,13 +242,44 @@ main {
     font-size: 35px;
   }
 
-  .logohead img {
+  .logohead img,
+  .brand-logo {
     width: 65px;
   }
 
-  nav ul {
+  .logohead,
+  .header-content {
+    position: relative;
     flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: inline-block;
+    margin-left: auto;
+  }
+
+  .logohead nav,
+  .header-content nav,
+  .navigation {
+    display: none;
+    width: 100%;
+    height: auto;
+  }
+
+  .logohead nav.is-open,
+  .header-content nav.is-open,
+  .navigation.is-open {
+    display: flex;
+  }
+
+  .logohead nav ul,
+  .header-content nav ul,
+  .navigation ul {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 12px;
+    padding: 12px 0;
   }
 
   .menuimages {
@@ -222,17 +305,9 @@ main {
   .section-heading h2 {
     font-size: 23px;
   }
-}
 
-footer {
-  background-color: #111111;
-  color: #eeeeee;
-}
-
-.footer-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding: 20px;
+  .footer-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
