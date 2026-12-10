@@ -3,16 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Periode une</title>
+    <meta
+      name="description"
+      content="Découvrez les principaux modèles dérivés de la Toyota Yaris."
+    />
+    <title>Période 5 — Modèles dérivés de la Yaris</title>
+
     <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+      defer
+    ></script>
     <script src="js/script.js" defer></script>
   </head>
+
   <body>
     <header>
       <div class="container">
         <div class="header-content">
           <div class="brand">
-            <a href="index.html" class="brand-link">
+            <a
+              href="index.html"
+              class="brand-link"
+              aria-label="Accueil Yaris par périodes"
+            >
               <img
                 src="img/icon.png"
                 alt="Logo Toyota Yaris"
@@ -22,12 +41,11 @@
 
             <div class="brand-title">
               <h1>YARIS PAR PÉRIODES</h1>
-
               <span class="brand-line"></span>
             </div>
           </div>
 
-          <nav class="navigation">
+          <nav class="navigation" aria-label="Navigation principale">
             <ul>
               <li>
                 <a href="periode1.html">
@@ -36,7 +54,6 @@
                   <span class="nav-date">1999 - 2006</span>
                 </a>
               </li>
-
               <li>
                 <a href="periode2.html">
                   <span class="nav-number"></span>
@@ -44,7 +61,6 @@
                   <span class="nav-date">2005 - 2012</span>
                 </a>
               </li>
-
               <li>
                 <a href="periode3.html">
                   <span class="nav-number"></span>
@@ -52,7 +68,6 @@
                   <span class="nav-date">2011 - 2020</span>
                 </a>
               </li>
-
               <li>
                 <a href="periode4.html">
                   <span class="nav-number"></span>
@@ -60,9 +75,8 @@
                   <span class="nav-date">2020 - Aujourd'hui</span>
                 </a>
               </li>
-
               <li>
-                <a href="periode5.html" class="active">
+                <a href="periode5.html" class="active" aria-current="page">
                   <span class="nav-number">05</span>
                   Modèles dérivés
                 </a>
@@ -73,7 +87,96 @@
       </div>
     </header>
 
-    <h2>Période 4 : Modèles Dérivés</h2>
-    <p>texte</p>
+    <main>
+      <div class="container">
+        <section
+          class="introduction derived-models"
+          aria-labelledby="titre-periode"
+        >
+          <div class="menuimages">
+            <div class="history-content">
+              <div class="section-heading">
+                <span class="section-subtitle">GAMME TOYOTA YARIS</span>
+                <h2 id="titre-periode">Période 5 : les modèles dérivés</h2>
+                <span class="section-line"></span>
+              </div>
+
+              <p>
+                Au fil des générations, la famille Yaris s'est élargie avec des
+                modèles qui reprennent son nom ou sa base technique. Certains
+                répondent à des usages différents, comme le monospace Yaris
+                Verso et le SUV Yaris Cross. D'autres, développés par Toyota
+                Gazoo Racing, mettent l'accent sur les performances et la
+                compétition : c'est le cas de la Yaris GRMN et de la GR Yaris.
+              </p>
+
+              <div class="swiper" aria-label="Galerie des modèles dérivés">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="img/EXTRA1.jpg" alt="Yaris GR" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="img/EXTRA2.jpg" alt="Yaris Verso" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="img/EXTRA3.jpeg" alt="Concept Funtime" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="img/EXTRA4.jpg" alt="Yaris GRMN" />
+                  </div>
+
+                  <div class="swiper-slide">
+                    <img src="img/EXTRA5.jpg.webp" alt="Yaris Cross" />
+                  </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+
+                <button
+                  class="swiper-button-prev"
+                  type="button"
+                  aria-label="Image précédente"
+                ></button>
+                <button
+                  class="swiper-button-next"
+                  type="button"
+                  aria-label="Image suivante"
+                ></button>
+              </div>
+
+              <h3>Quelques modèles de la famille</h3>
+              <ul>
+                <li>
+                  <strong>Yaris Verso :</strong> le petit monospace lancé en
+                  1999.
+                </li>
+                <li>
+                  <strong>Yaris GRMN :</strong> une série sportive produite en
+                  2018.
+                </li>
+                <li>
+                  <strong>GR Yaris :</strong> une sportive à transmission
+                  intégrale inspirée du rallye.
+                </li>
+                <li>
+                  <strong>Yaris Cross :</strong> un SUV urbain commercialisé à
+                  partir de 2021. Photo : @shots_by_ruben sur Instagram.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <p>Yaris par périodes</p>
+        <a href="index.html">Retour à l'accueil</a>
+      </div>
+    </footer>
   </body>
 </html>

@@ -310,3 +310,18 @@ footer {
     flex-direction: column;
   }
 }
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.derived-models .menuimages {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.derived-models .history-content {
+  width: 100%;
+}
