@@ -213,6 +213,7 @@ footer {
   background-color: var(--couleur-footer);
   color: var(--blanc);
 }
+
 .footer-content {
   display: flex;
   align-items: center;
@@ -324,4 +325,168 @@ footer {
 
 .derived-models .history-content {
   width: 100%;
+}
+
+.faq-page,
+.contact-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  color: var(--couleur-texte);
+}
+
+.faq-page h2,
+.contact-page h2 {
+  font-size: 27px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--couleur-separateur);
+  padding-bottom: 15px;
+}
+
+.faq-page details {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-separateur);
+  border-radius: var(--rayon);
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  color: var(--couleur-texte);
+}
+
+.faq-page summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.faq-page details p {
+  color: var(--couleur-texte-secondaire);
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.contact-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-page label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--couleur-separateur);
+  border-radius: 8px;
+  background: var(--couleur-carte);
+  color: var(--couleur-texte);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.contact-page textarea {
+  resize: vertical;
+}
+
+.contact-page button {
+  background: var(--red);
+  color: var(--white);
+  border: none;
+  padding: 14px 20px;
+  border-radius: var(--rayon);
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.contact-page button:hover {
+  opacity: 0.8;
+}
+
+.footer-content a {
+  color: var(--blanc);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-content a:hover {
+  color: var(--jaune);
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .faq-page,
+  .contact-page {
+    padding: 20px 15px;
+  }
+
+  .faq-page h2,
+  .contact-page h2 {
+    font-size: 23px;
+  }
+}
+
+.contact-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: var(--white);
+  color: var(--black);
+  border-radius: 5px;
+}
+
+.contact-page h2 {
+  color: var(--black);
+}
+
+.contact-page p {
+  color: var(--gris);
+}
+
+.contact-page label {
+  color: var(--black);
+}
+
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+  background-color: var(--white);
+  color: var(--black);
+  border: 1px solid #dddddd;
+}
+
+.faq-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: var(--white);
+  color: var(--black);
+  border-radius: 5px;
+}
+
+.faq-page h2,
+.faq-page summary {
+  color: var(--black);
+}
+
+.faq-page details {
+  background-color: var(--white);
+  color: var(--black);
+  border: 1px solid #dddddd;
+}
+
+.faq-page details p {
+  color: var(--gris);
+}
+
+@media (max-width: 600px) {
+  .contact-page,
+  .faq-page {
+    margin: 0 15px;
+    padding: 20px;
+  }
 }
