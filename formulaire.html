@@ -83,51 +83,43 @@
     <main>
       <h2>Formulaire de contact</h2>
 
-      <form action="https://formsubmit.co/VOTRE-EMAIL" method="POST">
-        <label for="nom">Nom :</label>
-        <input
-          type="text"
-          id="nom"
-          name="nom"
-          placeholder="Votre nom"
-          required
-        />
+<main>
+    <section class="contact-page">
 
-        <label for="email">Adresse e-mail :</label>
-        <input
-          type="email"
-          id="email"
-          name="email"
-          placeholder="Votre adresse e-mail"
-          required
-        />
+        <div class="section-heading">
+            <span class="section-subtitle">CONTACT</span>
+            <h2>Formulaire de contact</h2>
+            <p>Une question ou une suggestion ? Envoyez-nous un message !</p>
+        </div>
 
-        <label for="sujet">Sujet :</label>
-        <select id="sujet" name="sujet" required>
-          <option value="">Choisir un sujet</option>
-          <option>Question sur la Toyota Yaris</option>
-          <option>Suggestion pour le site</option>
-          <option>Autre demande</option>
-        </select>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
 
-        <label for="message">Votre message :</label>
-        <textarea
-          id="message"
-          name="message"
-          placeholder="Écrivez votre message ici..."
-          rows="6"
-          required
-        ></textarea>
+            <label for="email">Adresse e-mail :</label>
+            <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" required>
 
-        <input
-          type="hidden"
-          name="_subject"
-          value="Nouveau message - Site Yaris"
-        />
+            <label for="sujet">Sujet :</label>
+            <select id="sujet" name="sujet" required>
+                <option value="">Choisir un sujet</option>
+                <option value="Question">Question sur la Yaris</option>
+                <option value="Suggestion">Suggestion pour le site</option>
+                <option value="Erreur">Signaler une erreur</option>
+                <option value="Autre">Autre demande</option>
+            </select>
 
-        <button type="submit">Envoyer le message</button>
-      </form>
-    </main>
+            <label for="message">Votre message :</label>
+            <textarea id="message" name="message" rows="7" placeholder="Écrivez votre message ici..." required></textarea>
+
+            <input type="hidden" name="_subject" value="Nouveau message - Yaris par périodes">
+
+            <button type="submit">Envoyer le message</button>
+
+        </form>
+
+    </section>
+</main>
+
+<footer>
 
     <footer>
       <p>© 2026 - Yaris par périodes</p>
@@ -164,6 +156,10 @@
 
               <li>
                 <a href="faq.html">FAQ</a>
+              </li>
+
+              <li>
+                <a href="formulaire.html">Nous contacter (BETA)</a>
               </li>
             </ul>
           </div>
